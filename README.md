@@ -1,0 +1,81 @@
+# AI Short-Film Workflow
+
+A personal workflow for making cinematic AI short videos end to end:
+prompt design, generation, frame-level review, and agent-driven editing.
+
+By [@pougu47-boop](https://github.com/pougu47-boop) · X [@Gu333P36569](https://x.com/Gu333P36569)
+
+## What this is
+
+I build short cinematic clips with AI video models and a personal AI agent.
+The work is mostly about control: getting a generated face to look like a real
+person instead of a polished AI render, keeping character and outfit
+consistent across shots, and turning isolated 5-second clips into an edited
+piece instead of a pile of files.
+
+## Sample frames
+
+| Wuxia bridge, Jiangnan drizzle | Rainy-night café close-up |
+| --- | --- |
+| ![Wuxia bridge](frames/wuxia-bridge.jpg) | ![Café](frames/cafe.jpg) |
+
+| University library, late afternoon | Winter-dawn train platform |
+| --- | --- |
+| ![Library](frames/library.jpg) | ![Platform](frames/platform.jpg) |
+
+## The prompt standard
+
+Every clip is specified like a shot list, not a wish:
+
+- **Camera**: lens, aperture, movement (dolly-in, arc, rack focus), framing.
+- **Light**: film stock reference (Kodak Vision3 250D/500T), practical sources,
+  time of day, no creamy glamour lighting.
+- **Physics**: wind direction, petal/rain behaviour, hair and fabric response.
+- **Performance**: a three-stage micro-expression arc — restrained baseline,
+  an external trigger, eyes smiling before the mouth.
+- **Negative constraints**: explicit bans on the usual AI tells.
+
+### De-AI-look rules for young characters
+
+The single biggest lesson so far: words like "radiant", "captivating",
+"luminous makeup" and "glossy waves" push a 20-year-old college student into a
+mature, lead-actress render. The fix that works:
+
+- Bare matte skin, visible pores, peach fuzz, faint under-eye shadow.
+- Subtly asymmetrical, unretouched face.
+- Plain matte claw clip or low ponytail, wispy flyaways.
+- Faded everyday clothes instead of styled outfits and jewellery.
+- Restrained expressions; no sparkling, enchanting smiles.
+
+## Agent tooling around the clips
+
+The clips are only half of it. Around them I run a personal agent (Muse) with
+custom skills I installed and adapted:
+
+- **Video prompt workflow** — six-part prompt template, multi-segment
+  stitching with snapshot continuity, frame extraction for review.
+- **Concat MCP editing** — the open-source Concat video editor driven through
+  its MCP server from a cloud VM: create project, import clips, sequence the
+  timeline, add titles/captions, export. Export needed a software Vulkan
+  renderer (Mesa lavapipe) on the GPU-less VM; verified 1280×720 H.264 output.
+- **X search via Grok** — a skill that searches current discussion on X through
+  the Grok Build CLI, used for tracking what people are saying about AI video
+  tools.
+- **Last-30-days research, web scraping (Scrapling), animated-short-film
+  pipeline, video pre-production planning** — installed as agent skills for
+  research and planning around each project.
+
+## What I want to build with Grok
+
+- Use Grok's X search and API inside the agent workflow for real-time
+  research on AI video tools, models and audience reactions.
+- Use Grok Build as a second coding agent for the editing/automation glue
+  (MCP servers, frame-check scripts, stitching pipelines).
+- Test Grok's image/video generation against my current prompt standard,
+  especially the de-AI-look rules above, and publish honest comparisons.
+
+## Status
+
+Active personal project, iterated daily. Clips are generated, reviewed frame
+by frame, and re-prompted when a character reads as too polished or too old
+for the role.
