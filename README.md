@@ -23,6 +23,19 @@ piece instead of a pile of files.
 | --- | --- |
 | ![Library](frames/library.jpg) | ![Platform](frames/platform.jpg) |
 
+## Videos
+
+All clips are in [`videos/`](videos/):
+
+1. [Wuxia bridge, photorealistic](videos/01-wuxia-bridge-photoreal.mp4) — Jiangnan drizzle, oil-paper umbrella, crane-down shot.
+2. [Wuxia bridge, 2D anime](videos/02-wuxia-bridge-anime.mp4) — same scene, hand-drawn style, peach-blossom dusk.
+3. [Wuxia bridge, live-action period film](videos/03-wuxia-bridge-live-action.mp4) — golden hour, 35mm anamorphic look.
+4. [Rainy-night café close-up](videos/04-cafe-closeup.mp4) — tired gaze to recognition to a genuine smile.
+5. [Winter-dawn platform close-up](videos/05-platform-closeup.mp4) — breath plume, a snowflake, quiet relief.
+6. [University library close-up](videos/06-library-closeup.mp4) — the reference for the de-AI-look standard below.
+7. [Riverside sunset close-up](videos/07-riverside-closeup.mp4) — first version, rejected as too polished and too mature.
+8. [Riverside sunset, revised](videos/08-riverside-closeup-revised.mp4) — regenerated after that feedback.
+
 ## The prompt standard
 
 Every clip is specified like a shot list, not a wish:
