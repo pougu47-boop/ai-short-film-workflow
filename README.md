@@ -92,3 +92,14 @@ custom skills I installed and adapted:
 Active personal project, iterated daily. Clips are generated, reviewed frame
 by frame, and re-prompted when a character reads as too polished or too old
 for the role.
+
+
+## Maintenance
+
+Actively maintained by the author. New clips, prompt revisions and workflow
+notes are added as they are produced; issues and suggestions are welcome.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The workflow notes and prompt templates may be
+reused freely; please credit the author for the video clips.
